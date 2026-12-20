@@ -38,6 +38,16 @@ a team ([video](https://www.youtube.com/watch?v=hGKTMSq7f1w)), and
 [The Residual](https://github.com/Prashant-Bhar8waj/The_Residual), the static blog where I write about
 what I learn.
 
+### Things that went wrong
+
+Not everything worked the first time. A few examples:
+
+- My calibration code once returned a focal length of 8800 px for a camera that has 800. One check on the starting values was too loose, and one run out of thirty slipped through it.
+- My inspection agent got 32 of 60 requests right in its first full run. The model had the right answers. My own parser threw them away because a closing tag was missing. After the fix it got 59.
+- The same model, asked for a verdict without help, made up its own rule: "any defect with a score above 0.9 counts as a critical defect". Nobody had told it that.
+- I quantised a detector to 8 bits to make it faster. On a Xeon server it became twice as fast. On my MacBook it became slower.
+- My handwritten t is so short that I had to stretch it by 18% for the headings on my website.
+
 ### What I use
 
 Python, PyTorch, OpenCV, NumPy and C++ for most things. ONNX Runtime for small models, Hugging Face
