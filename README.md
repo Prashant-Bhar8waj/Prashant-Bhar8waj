@@ -26,6 +26,9 @@ All of them use public data. For each one I give the results as numbers and say 
 | [edge-defect-detector](https://github.com/Prashant-Bhar8waj/edge_defect_detector) | YOLO11n for PCB defects, exported to ONNX, quantised to 8 bits, run from C++ | 8-bit only works with the box-decoding nodes left in float; it is twice as fast on a Xeon and slower on an M4 Pro |
 | vlm-defect-inspection (repository soon) | Florence-2, Grounding DINO and Qwen3-VL against a small detector on the same defects | Without training no model finds the defects; fine-tuned Florence-2 reaches F1 0.95 against 0.94 for YOLO11n, at 16 times the time per image |
 | inspection-agent (repository soon) | A local Qwen3 model answers questions about boards by calling inspection tools over MCP | With the rules in the prompt the 4B model gets 52 of 60 right; with the rules applied in code, 59 |
+| calib-from-scratch (repository soon) | Zhang's method and the refinement written by hand, tested on pictures rendered through a known camera | Same numbers as OpenCV. Boards held straight on fit just as well as tilted ones, but put the focal length about 2% off instead of 0.035% |
+| stereo-rig-depth (repository soon) | Two cameras from calibration to millimetres, and what happens when one of them turns a little | A turn of 0.05 degrees moves depth at 1 m by 9 mm and does not show in the row check. Three pictures of the board bring the error back under 0.1 mm |
+| light-field-from-scratch (repository soon) | Views, refocusing, depth and decoding of a raw microlens image, on a Lytro photo and a rendered scene | Depth from the slopes in epipolar images has 0.8% bad pixels on the rendered scene. The microlens grid comes out of a white image to 0.00005 px |
 
 Earlier work: [PlantBot](https://github.com/Prashant-Bhar8waj/PlantBot), a plant-care robot built in
 a team ([video](https://www.youtube.com/watch?v=hGKTMSq7f1w)), and
