@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner_page.svg" alt="Prashant Bhardwaj, computer vision for industrial inspection" width="100%"></p>
+<p align="center"><img src="assets/banner_page2.svg" alt="Prashant Bhardwaj, computer vision for industrial inspection" width="100%"></p>
 
 I work on computer vision for industrial inspection. I did my M.Sc. in Visual Computing at Saarland
 University, and since June 2023 I have worked at K|Lens GmbH on camera-based inspection systems.
