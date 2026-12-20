@@ -12,7 +12,7 @@ manuscript is under submission.
 
 ### Recent projects
 
-Each one uses public data, says what came out with numbers, and lists what it does not cover.
+All of them use public data. For each one I give the results as numbers and say what it does not cover.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Prashant-Bhar8waj/stereo-sgm/main/docs/figures/cloud_storage.gif" alt="Point cloud from stereo matching with a pick frame" height="230">
