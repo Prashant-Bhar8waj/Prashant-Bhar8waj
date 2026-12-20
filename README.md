@@ -7,6 +7,9 @@ My master's thesis, LUMINA, classifies defects from five camera views of the sam
 transformer. Gates in the model learn how much to trust each view. The thesis was graded 1.0, and the
 manuscript is under submission.
 
+<p align="center"><img src="assets/five_views.gif" alt="Five cameras around a knot, each seeing a different part of it" width="100%"></p>
+<p align="center"><sub>Five cameras, one part, each seeing a different piece of it. That is the problem my thesis works on.</sub></p>
+
 ### Recent projects
 
 Each one uses public data, says what came out with numbers, and lists what it does not cover.
