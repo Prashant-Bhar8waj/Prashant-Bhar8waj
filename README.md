@@ -20,6 +20,12 @@ All of them use public data. For each one I give the results as numbers and say 
 </p>
 <p align="center"><sub>Left: depth from my stereo matcher and the pose a gripper would use. Right: defects found by the 3 MB int8 detector.</sub></p>
 
+<p align="center">
+  <img src="assets/lightfield_parallax.gif" alt="Moving the view around inside the lens opening of a light field camera" width="49%">
+  <img src="assets/lightfield_refocus.gif" alt="Choosing the focus after the shot" width="49%">
+</p>
+<p align="center"><sub>One exposure from a Lytro Illum light field camera. Left: the view moves around inside the lens opening. Right: the focus is chosen after the shot. Photo from the Stanford Lytro Light Field Archive (Sunder Raj, Lowney, Shah and Wetzstein, 2016).</sub></p>
+
 | Project | What it does | What came out |
 |---|---|---|
 | [stereo-sgm](https://github.com/Prashant-Bhar8waj/stereo-sgm) | Semi-global matching in NumPy, from calibration to a gripper pose on a flat box face | Keeps more pixels than OpenCV SGBM on four Middlebury scenes, with an error rate within 2 points of it, and runs about 15 times slower |
