@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Prashant Bhardwaj, computer vision for industrial inspection">
+<style>
+.bg{fill:#0d1420}
+.tr{fill:none;stroke:#1f6f5c;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+.pad{fill:#0d1420;stroke:#2a8f76;stroke-width:2.4;opacity:.7}
+.beam{fill:url(#beam)}
+.box{fill:none;stroke-width:2}
+.el{stroke:#ff5d5d} .co{stroke:#4ea8ff}
+.lab{font:600 11px ui-monospace,SFMono-Regular,Menlo,monospace}
+.lel{fill:#ff8a8a} .lco{fill:#8cc6ff}
+.name{font:700 34px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f2f5f8}
+.sub{font:400 15px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#a9b6c4}
+.tag{font:500 12px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#2fd3a5}
+
+.tr{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s ease-out forwards}
+.beam{animation:sweep 7.0s linear infinite}
+.hit{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop 7.0s ease-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes sweep{from{transform:translateX(250px)}to{transform:translateX(1000px)}}
+@keyframes pop{0%{opacity:0;transform:scale(1.6)}4%{opacity:1;transform:scale(1)}55%{opacity:1}68%,100%{opacity:0}}
+.cur{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+</style>
+<defs><linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#2fd3a5" stop-opacity="0"/><stop offset=".85" stop-color="#2fd3a5" stop-opacity=".18"/><stop offset="1" stop-color="#7cf5d2" stop-opacity=".9"/></linearGradient><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0d1420"/><stop offset=".3" stop-color="#0d1420"/><stop offset=".46" stop-color="#0d1420" stop-opacity="0"/></linearGradient><clipPath id="card"><rect width="960" height="240" rx="14"/></clipPath></defs>
+<g clip-path="url(#card)">
+<rect class="bg" width="960" height="240"/>
+<path class="tr" d="M1.0,18.0 L80.0,18.0 L149.0,18.0 L221.0,18.0 L345.0,18.0 L460.0,18.0 L531.0,18.0 L598.0,18.0 L673.0,18.0 L813.0,18.0 L880.0,18.0 L990.0,18.0 L1055.0,18.0" style="animation-delay:0.00s"/>
+<path class="tr" d="M-27.0,39.0 L107.0,39.0 L191.0,39.0 L201.5,28.5 L333.5,28.5 L344.0,18.0 L467.0,18.0 L581.0,18.0 L700.0,18.0 L818.0,18.0 L979.0,18.0 L1049.0,18.0" style="animation-delay:0.08s"/>
+<path class="tr" d="M-25.0,60.0 L100.0,60.0 L110.5,70.5 L189.5,70.5 L302.5,70.5 L313.0,60.0 L470.0,60.0 L631.0,60.0 L731.0,60.0 L741.5,70.5 L877.5,70.5 L888.0,81.0 L956.0,81.0 L1050.0,81.0 L1060.5,70.5" style="animation-delay:0.16s"/>
+<path class="tr" d="M45.0,81.0 L149.0,81.0 L159.5,91.5 L264.5,91.5 L275.0,81.0 L398.0,81.0 L408.5,91.5 L484.5,91.5 L594.5,91.5 L605.0,102.0 L675.0,102.0 L685.5,112.5 L815.5,112.5 L826.0,102.0 L990.0,102.0 L1000.5,112.5" style="animation-delay:0.24s"/>
+<path class="tr" d="M44.0,102.0 L133.0,102.0 L143.5,91.5 L236.5,91.5 L247.0,81.0 L360.0,81.0 L370.5,91.5 L446.5,91.5 L571.5,91.5 L714.5,91.5 L780.5,91.5 L791.0,102.0 L901.0,102.0 L911.5,91.5 L1032.5,91.5" style="animation-delay:0.32s"/>
+<path class="tr" d="M-21.0,123.0 L107.0,123.0 L117.5,133.5 L255.5,133.5 L266.0,123.0 L404.0,123.0 L414.5,133.5 L518.5,133.5 L638.5,133.5 L649.0,144.0 L768.0,144.0 L778.5,154.5 L848.5,154.5 L859.0,165.0 L1013.0,165.0 L1023.5,154.5" style="animation-delay:0.40s"/>
+<path class="tr" d="M-2.0,144.0 L140.0,144.0 L289.0,144.0 L415.0,144.0 L425.5,133.5 L530.5,133.5 L658.5,133.5 L669.0,144.0 L810.0,144.0 L820.5,133.5 L983.5,133.5 L994.0,144.0 L1148.0,144.0" style="animation-delay:0.48s"/>
+<path class="tr" d="M-16.0,165.0 L132.0,165.0 L236.0,165.0 L246.5,175.5 L352.5,175.5 L363.0,165.0 L452.0,165.0 L462.5,175.5 L548.5,175.5 L559.0,165.0 L680.0,165.0 L784.0,165.0 L854.0,165.0 L929.0,165.0 L1089.0,165.0" style="animation-delay:0.56s"/>
+<path class="tr" d="M19.0,186.0 L130.0,186.0 L200.0,186.0 L281.0,186.0 L344.0,186.0 L354.5,196.5 L517.5,196.5 L655.5,196.5 L775.5,196.5 L879.5,196.5 L890.0,186.0 L952.0,186.0 L962.5,175.5 L1089.5,175.5" style="animation-delay:0.64s"/>
+<path class="tr" d="M24.0,207.0 L114.0,207.0 L215.0,207.0 L225.5,217.5 L391.5,217.5 L402.0,228.0 L520.0,228.0 L684.0,228.0 L797.0,228.0 L921.0,228.0 L931.5,217.5 L1058.5,217.5 L1069.0,228.0" style="animation-delay:0.72s"/>
+<path class="tr" d="M-25.0,228.0 L106.0,228.0 L266.0,228.0 L397.0,228.0 L407.5,217.5 L502.5,217.5 L513.0,207.0 L637.0,207.0 L647.5,196.5 L804.5,196.5 L872.5,196.5 L883.0,186.0 L1031.0,186.0 L1041.5,196.5" style="animation-delay:0.80s"/>
+<circle class="pad" cx="581.0" cy="18.0" r="5"/>
+<circle class="pad" cx="888.0" cy="81.0" r="5"/>
+<circle class="pad" cx="605.0" cy="102.0" r="5"/>
+<circle class="pad" cx="685.5" cy="112.5" r="5"/>
+<circle class="pad" cx="826.0" cy="102.0" r="5"/>
+<circle class="pad" cx="360.0" cy="81.0" r="5"/>
+<circle class="pad" cx="446.5" cy="91.5" r="5"/>
+<circle class="pad" cx="714.5" cy="91.5" r="5"/>
+<circle class="pad" cx="791.0" cy="102.0" r="5"/>
+<circle class="pad" cx="911.5" cy="91.5" r="5"/>
+<circle class="pad" cx="559.0" cy="165.0" r="5"/>
+<circle class="pad" cx="354.5" cy="196.5" r="5"/>
+<circle class="pad" cx="879.5" cy="196.5" r="5"/>
+<circle class="pad" cx="684.0" cy="228.0" r="5"/>
+<circle class="pad" cx="921.0" cy="228.0" r="5"/>
+<circle class="pad" cx="397.0" cy="228.0" r="5"/>
+<rect class="beam" x="-90" y="0" width="90" height="240"/>
+<g class="hit" style="animation-delay:1.33s"><rect class="box el" x="379.0" y="47.0" width="26" height="22" rx="2"/><text class="lab lel" x="379.0" y="42.0">open 0.93</text></g>
+<g class="hit" style="animation-delay:2.47s"><rect class="box co" x="503.0" y="128.0" width="24" height="24" rx="2"/><text class="lab lco" x="503.0" y="123.0">spur 0.86</text></g>
+<g class="hit" style="animation-delay:3.53s"><rect class="box el" x="614.0" y="66.0" width="28" height="22" rx="2"/><text class="lab lel" x="614.0" y="61.0">short 0.88</text></g>
+<g class="hit" style="animation-delay:4.59s"><rect class="box co" x="730.0" y="171.0" width="24" height="22" rx="2"/><text class="lab lco" x="730.0" y="166.0">mousebite 0.81</text></g>
+<g class="hit" style="animation-delay:5.67s"><rect class="box co" x="845.0" y="88.0" width="26" height="24" rx="2"/><text class="lab lco" x="845.0" y="83.0">pin-hole 0.90</text></g>
+<rect width="528.0" height="240" fill="url(#fade)"/>
+<text class="tag" x="36" y="70">$ inspect --board 90100081<tspan class="cur">_</tspan></text>
+<text class="name" x="36" y="122">Prashant Bhardwaj</text>
+<text class="sub" x="36" y="152">Computer vision for industrial inspection</text>
+<text class="sub" x="36" y="176">3D reconstruction · defect detection · local models</text>
+</g></svg>

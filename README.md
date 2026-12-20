@@ -1,8 +1,7 @@
-## Hi, I'm Prashant
+<p align="center"><img src="assets/banner.svg" alt="Prashant Bhardwaj, computer vision for industrial inspection" width="100%"></p>
 
 I work on computer vision for industrial inspection. I did my M.Sc. in Visual Computing at Saarland
-University, and since June 2023 I have been a working student (20 hours a week) at K|Lens GmbH, where
-I work on camera-based inspection systems.
+University, and since June 2023 I have worked at K|Lens GmbH on camera-based inspection systems.
 
 My master's thesis, LUMINA, classifies defects from five camera views of the same part with one
 transformer. Gates in the model learn how much to trust each view. The thesis was graded 1.0, and the
@@ -11,6 +10,12 @@ manuscript is under submission.
 ### Recent projects
 
 Each one uses public data, says what came out with numbers, and lists what it does not cover.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Prashant-Bhar8waj/stereo-sgm/main/docs/figures/cloud_storage.gif" alt="Point cloud from stereo matching with a pick frame" height="230">
+  <img src="https://raw.githubusercontent.com/Prashant-Bhar8waj/edge_defect_detector/main/docs/figures/detections.gif" alt="PCB defect detections from the 3 MB model" height="230">
+</p>
+<p align="center"><sub>Left: depth from my stereo matcher and the pose a gripper would use. Right: defects found by the 3 MB int8 detector.</sub></p>
 
 | Project | What it does | What came out |
 |---|---|---|
